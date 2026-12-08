@@ -5,6 +5,7 @@ import { fileURLToPath } from 'url';
 import dotenv from 'dotenv';
 import { GoogleGenAI } from '@google/genai';
 import { requestReplayOpinion } from './src/data/replayAgent.ts';
+import { defaultReplayId, isReplayCaseId, replayCases } from './src/data/replayCatalog.ts';
 
 dotenv.config();
 
@@ -135,11 +136,15 @@ Always provide clear, objective, data-dense analysis with journalistic authority
   });
 
   // Optional second opinion on frozen historical evidence; never accept a free-form prompt.
-  app.post('/api/replay/second-opinion', async (_req: Request, res: Response) => {
+  app.post('/api/replay/second-opinion', async (req: Request, res: Response) => {
+    const caseId = req.body?.caseId ?? defaultReplayId;
+    if (!isReplayCaseId(caseId)) return res.status(400).json({ error: 'Unknown replay case.' });
+    const { packet } = replayCases[caseId];
+    if (packet.rulesTopic === null) return res.status(409).json({ error: 'The full series failed the stability check.' });
     const model = process.env.REPLAY_GEMINI_MODEL;
     if (!ai || !model) return res.status(503).json({ error: 'Optional agent is not enabled.' });
     try {
-      const decision = await requestReplayOpinion(ai, model);
+      const decision = await requestReplayOpinion(ai, model, packet);
       if (!decision) return res.status(422).json({ error: 'No evidence-checked agent answer.' });
       return res.json(decision);
     } catch {

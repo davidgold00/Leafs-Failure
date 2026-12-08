@@ -1,0 +1,565 @@
+[
+  {
+    "season": "2016–17",
+    "year": 2017,
+    "round": 1,
+    "team": "WSH",
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/TOR/20162017",
+    "games": [
+      {
+        "id": 2016030131,
+        "date": "2017-04-13",
+        "goals": 2,
+        "against": 3
+      },
+      {
+        "id": 2016030132,
+        "date": "2017-04-15",
+        "goals": 4,
+        "against": 3
+      },
+      {
+        "id": 2016030133,
+        "date": "2017-04-17",
+        "goals": 4,
+        "against": 3
+      },
+      {
+        "id": 2016030134,
+        "date": "2017-04-19",
+        "goals": 4,
+        "against": 5
+      },
+      {
+        "id": 2016030135,
+        "date": "2017-04-21",
+        "goals": 1,
+        "against": 2
+      },
+      {
+        "id": 2016030136,
+        "date": "2017-04-23",
+        "goals": 1,
+        "against": 2
+      }
+    ],
+    "wins": 2,
+    "losses": 4,
+    "goals": 16,
+    "against": 18
+  },
+  {
+    "season": "2017–18",
+    "year": 2018,
+    "round": 1,
+    "team": "BOS",
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/TOR/20172018",
+    "games": [
+      {
+        "id": 2017030121,
+        "date": "2018-04-12",
+        "goals": 1,
+        "against": 5
+      },
+      {
+        "id": 2017030122,
+        "date": "2018-04-14",
+        "goals": 3,
+        "against": 7
+      },
+      {
+        "id": 2017030123,
+        "date": "2018-04-16",
+        "goals": 4,
+        "against": 2
+      },
+      {
+        "id": 2017030124,
+        "date": "2018-04-19",
+        "goals": 1,
+        "against": 3
+      },
+      {
+        "id": 2017030125,
+        "date": "2018-04-21",
+        "goals": 4,
+        "against": 3
+      },
+      {
+        "id": 2017030126,
+        "date": "2018-04-23",
+        "goals": 3,
+        "against": 1
+      },
+      {
+        "id": 2017030127,
+        "date": "2018-04-25",
+        "goals": 4,
+        "against": 7
+      }
+    ],
+    "wins": 3,
+    "losses": 4,
+    "goals": 20,
+    "against": 28
+  },
+  {
+    "season": "2018–19",
+    "year": 2019,
+    "round": 1,
+    "team": "BOS",
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/TOR/20182019",
+    "games": [
+      {
+        "id": 2018030121,
+        "date": "2019-04-11",
+        "goals": 4,
+        "against": 1
+      },
+      {
+        "id": 2018030122,
+        "date": "2019-04-13",
+        "goals": 1,
+        "against": 4
+      },
+      {
+        "id": 2018030123,
+        "date": "2019-04-15",
+        "goals": 3,
+        "against": 2
+      },
+      {
+        "id": 2018030124,
+        "date": "2019-04-17",
+        "goals": 4,
+        "against": 6
+      },
+      {
+        "id": 2018030125,
+        "date": "2019-04-19",
+        "goals": 2,
+        "against": 1
+      },
+      {
+        "id": 2018030126,
+        "date": "2019-04-21",
+        "goals": 2,
+        "against": 4
+      },
+      {
+        "id": 2018030127,
+        "date": "2019-04-23",
+        "goals": 1,
+        "against": 5
+      }
+    ],
+    "wins": 3,
+    "losses": 4,
+    "goals": 17,
+    "against": 23
+  },
+  {
+    "season": "2019–20",
+    "year": 2020,
+    "round": 0,
+    "team": "CBJ",
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/TOR/20192020",
+    "games": [
+      {
+        "id": 2019030051,
+        "date": "2020-08-02",
+        "goals": 0,
+        "against": 2
+      },
+      {
+        "id": 2019030052,
+        "date": "2020-08-04",
+        "goals": 3,
+        "against": 0
+      },
+      {
+        "id": 2019030053,
+        "date": "2020-08-06",
+        "goals": 3,
+        "against": 4
+      },
+      {
+        "id": 2019030054,
+        "date": "2020-08-07",
+        "goals": 4,
+        "against": 3
+      },
+      {
+        "id": 2019030055,
+        "date": "2020-08-09",
+        "goals": 0,
+        "against": 3
+      }
+    ],
+    "wins": 2,
+    "losses": 3,
+    "goals": 10,
+    "against": 12
+  },
+  {
+    "season": "2020–21",
+    "year": 2021,
+    "round": 1,
+    "team": "MTL",
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/TOR/20202021",
+    "games": [
+      {
+        "id": 2020030171,
+        "date": "2021-05-20",
+        "goals": 1,
+        "against": 2
+      },
+      {
+        "id": 2020030172,
+        "date": "2021-05-22",
+        "goals": 5,
+        "against": 1
+      },
+      {
+        "id": 2020030173,
+        "date": "2021-05-24",
+        "goals": 2,
+        "against": 1
+      },
+      {
+        "id": 2020030174,
+        "date": "2021-05-25",
+        "goals": 4,
+        "against": 0
+      },
+      {
+        "id": 2020030175,
+        "date": "2021-05-27",
+        "goals": 3,
+        "against": 4
+      },
+      {
+        "id": 2020030176,
+        "date": "2021-05-29",
+        "goals": 2,
+        "against": 3
+      },
+      {
+        "id": 2020030177,
+        "date": "2021-05-31",
+        "goals": 1,
+        "against": 3
+      }
+    ],
+    "wins": 3,
+    "losses": 4,
+    "goals": 18,
+    "against": 14
+  },
+  {
+    "season": "2021–22",
+    "year": 2022,
+    "round": 1,
+    "team": "TBL",
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/TOR/20212022",
+    "games": [
+      {
+        "id": 2021030121,
+        "date": "2022-05-02",
+        "goals": 5,
+        "against": 0
+      },
+      {
+        "id": 2021030122,
+        "date": "2022-05-04",
+        "goals": 3,
+        "against": 5
+      },
+      {
+        "id": 2021030123,
+        "date": "2022-05-06",
+        "goals": 5,
+        "against": 2
+      },
+      {
+        "id": 2021030124,
+        "date": "2022-05-08",
+        "goals": 3,
+        "against": 7
+      },
+      {
+        "id": 2021030125,
+        "date": "2022-05-10",
+        "goals": 4,
+        "against": 3
+      },
+      {
+        "id": 2021030126,
+        "date": "2022-05-12",
+        "goals": 3,
+        "against": 4
+      },
+      {
+        "id": 2021030127,
+        "date": "2022-05-14",
+        "goals": 1,
+        "against": 2
+      }
+    ],
+    "wins": 3,
+    "losses": 4,
+    "goals": 24,
+    "against": 23
+  },
+  {
+    "season": "2022–23",
+    "year": 2023,
+    "round": 1,
+    "team": "TBL",
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/TOR/20222023",
+    "games": [
+      {
+        "id": 2022030121,
+        "date": "2023-04-18",
+        "goals": 3,
+        "against": 7
+      },
+      {
+        "id": 2022030122,
+        "date": "2023-04-20",
+        "goals": 7,
+        "against": 2
+      },
+      {
+        "id": 2022030123,
+        "date": "2023-04-22",
+        "goals": 4,
+        "against": 3
+      },
+      {
+        "id": 2022030124,
+        "date": "2023-04-24",
+        "goals": 5,
+        "against": 4
+      },
+      {
+        "id": 2022030125,
+        "date": "2023-04-27",
+        "goals": 2,
+        "against": 4
+      },
+      {
+        "id": 2022030126,
+        "date": "2023-04-29",
+        "goals": 2,
+        "against": 1
+      }
+    ],
+    "wins": 4,
+    "losses": 2,
+    "goals": 23,
+    "against": 21
+  },
+  {
+    "season": "2022–23",
+    "year": 2023,
+    "round": 2,
+    "team": "FLA",
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/TOR/20222023",
+    "games": [
+      {
+        "id": 2022030211,
+        "date": "2023-05-02",
+        "goals": 2,
+        "against": 4
+      },
+      {
+        "id": 2022030212,
+        "date": "2023-05-04",
+        "goals": 2,
+        "against": 3
+      },
+      {
+        "id": 2022030213,
+        "date": "2023-05-07",
+        "goals": 2,
+        "against": 3
+      },
+      {
+        "id": 2022030214,
+        "date": "2023-05-10",
+        "goals": 2,
+        "against": 1
+      },
+      {
+        "id": 2022030215,
+        "date": "2023-05-12",
+        "goals": 2,
+        "against": 3
+      }
+    ],
+    "wins": 1,
+    "losses": 4,
+    "goals": 10,
+    "against": 14
+  },
+  {
+    "season": "2023–24",
+    "year": 2024,
+    "round": 1,
+    "team": "BOS",
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/TOR/20232024",
+    "games": [
+      {
+        "id": 2023030121,
+        "date": "2024-04-20",
+        "goals": 1,
+        "against": 5
+      },
+      {
+        "id": 2023030122,
+        "date": "2024-04-22",
+        "goals": 3,
+        "against": 2
+      },
+      {
+        "id": 2023030123,
+        "date": "2024-04-24",
+        "goals": 2,
+        "against": 4
+      },
+      {
+        "id": 2023030124,
+        "date": "2024-04-27",
+        "goals": 1,
+        "against": 3
+      },
+      {
+        "id": 2023030125,
+        "date": "2024-04-30",
+        "goals": 2,
+        "against": 1
+      },
+      {
+        "id": 2023030126,
+        "date": "2024-05-02",
+        "goals": 2,
+        "against": 1
+      },
+      {
+        "id": 2023030127,
+        "date": "2024-05-04",
+        "goals": 1,
+        "against": 2
+      }
+    ],
+    "wins": 3,
+    "losses": 4,
+    "goals": 12,
+    "against": 18
+  },
+  {
+    "season": "2024–25",
+    "year": 2025,
+    "round": 1,
+    "team": "OTT",
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/TOR/20242025",
+    "games": [
+      {
+        "id": 2024030111,
+        "date": "2025-04-20",
+        "goals": 6,
+        "against": 2
+      },
+      {
+        "id": 2024030112,
+        "date": "2025-04-22",
+        "goals": 3,
+        "against": 2
+      },
+      {
+        "id": 2024030113,
+        "date": "2025-04-24",
+        "goals": 3,
+        "against": 2
+      },
+      {
+        "id": 2024030114,
+        "date": "2025-04-26",
+        "goals": 3,
+        "against": 4
+      },
+      {
+        "id": 2024030115,
+        "date": "2025-04-29",
+        "goals": 0,
+        "against": 4
+      },
+      {
+        "id": 2024030116,
+        "date": "2025-05-01",
+        "goals": 4,
+        "against": 2
+      }
+    ],
+    "wins": 4,
+    "losses": 2,
+    "goals": 19,
+    "against": 16
+  },
+  {
+    "season": "2024–25",
+    "year": 2025,
+    "round": 2,
+    "team": "FLA",
+    "source": "https://api-web.nhle.com/v1/club-schedule-season/TOR/20242025",
+    "games": [
+      {
+        "id": 2024030211,
+        "date": "2025-05-05",
+        "goals": 5,
+        "against": 4
+      },
+      {
+        "id": 2024030212,
+        "date": "2025-05-07",
+        "goals": 4,
+        "against": 3
+      },
+      {
+        "id": 2024030213,
+        "date": "2025-05-09",
+        "goals": 4,
+        "against": 5
+      },
+      {
+        "id": 2024030214,
+        "date": "2025-05-11",
+        "goals": 0,
+        "against": 2
+      },
+      {
+        "id": 2024030215,
+        "date": "2025-05-14",
+        "goals": 1,
+        "against": 6
+      },
+      {
+        "id": 2024030216,
+        "date": "2025-05-16",
+        "goals": 2,
+        "against": 0
+      },
+      {
+        "id": 2024030217,
+        "date": "2025-05-18",
+        "goals": 1,
+        "against": 6
+      }
+    ],
+    "wins": 3,
+    "losses": 4,
+    "goals": 17,
+    "against": 26
+  }
+]

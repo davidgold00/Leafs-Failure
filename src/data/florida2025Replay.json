@@ -1,0 +1,392 @@
+{
+  "team": "TOR",
+  "opponent": "FLA",
+  "season": "2024–25",
+  "games": [
+    {
+      "number": 1,
+      "id": 2024030211,
+      "date": "2025-05-05",
+      "opponent": "FLA",
+      "goals": 5,
+      "against": 4,
+      "offense": {
+        "five": {
+          "shots": 29,
+          "goals": 5,
+          "xg": 1.814987
+        },
+        "power": {
+          "shots": 12,
+          "goals": 0,
+          "xg": 1.148108
+        },
+        "other": {
+          "shots": 4,
+          "goals": 0,
+          "xg": 0.605502
+        }
+      }
+    },
+    {
+      "number": 2,
+      "id": 2024030212,
+      "date": "2025-05-07",
+      "opponent": "FLA",
+      "goals": 4,
+      "against": 3,
+      "offense": {
+        "five": {
+          "shots": 27,
+          "goals": 3,
+          "xg": 1.133459
+        },
+        "power": {
+          "shots": 4,
+          "goals": 1,
+          "xg": 0.604614
+        },
+        "other": {
+          "shots": 1,
+          "goals": 0,
+          "xg": 0.337727
+        }
+      }
+    },
+    {
+      "number": 3,
+      "id": 2024030213,
+      "date": "2025-05-09",
+      "opponent": "FLA",
+      "goals": 4,
+      "against": 5,
+      "offense": {
+        "five": {
+          "shots": 36,
+          "goals": 3,
+          "xg": 2.091773
+        },
+        "power": {
+          "shots": 4,
+          "goals": 1,
+          "xg": 0.611392
+        },
+        "other": {
+          "shots": 0,
+          "goals": 0,
+          "xg": 0
+        }
+      }
+    },
+    {
+      "number": 4,
+      "id": 2024030214,
+      "date": "2025-05-11",
+      "opponent": "FLA",
+      "goals": 0,
+      "against": 2,
+      "offense": {
+        "five": {
+          "shots": 27,
+          "goals": 0,
+          "xg": 1.014225
+        },
+        "power": {
+          "shots": 9,
+          "goals": 0,
+          "xg": 0.220665
+        },
+        "other": {
+          "shots": 6,
+          "goals": 0,
+          "xg": 1.379834
+        }
+      }
+    },
+    {
+      "number": 5,
+      "id": 2024030215,
+      "date": "2025-05-14",
+      "opponent": "FLA",
+      "goals": 1,
+      "against": 6,
+      "offense": {
+        "five": {
+          "shots": 35,
+          "goals": 1,
+          "xg": 2.091385
+        },
+        "power": {
+          "shots": 8,
+          "goals": 0,
+          "xg": 0.99569
+        },
+        "other": {
+          "shots": 1,
+          "goals": 0,
+          "xg": 0.007871
+        }
+      }
+    },
+    {
+      "number": 6,
+      "id": 2024030216,
+      "date": "2025-05-16",
+      "opponent": "FLA",
+      "goals": 2,
+      "against": 0,
+      "offense": {
+        "five": {
+          "shots": 26,
+          "goals": 2,
+          "xg": 1.9479
+        },
+        "power": {
+          "shots": 3,
+          "goals": 0,
+          "xg": 0.047129
+        },
+        "other": {
+          "shots": 2,
+          "goals": 0,
+          "xg": 0.190926
+        }
+      }
+    },
+    {
+      "number": 7,
+      "id": 2024030217,
+      "date": "2025-05-18",
+      "opponent": "FLA",
+      "goals": 1,
+      "against": 6,
+      "offense": {
+        "five": {
+          "shots": 35,
+          "goals": 1,
+          "xg": 1.987178
+        },
+        "power": {
+          "shots": 0,
+          "goals": 0,
+          "xg": 0
+        },
+        "other": {
+          "shots": 1,
+          "goals": 0,
+          "xg": 0.021179
+        }
+      }
+    }
+  ],
+  "regular": {
+    "games": 82,
+    "offense": {
+      "five": {
+        "shots": 2671,
+        "goals": 171,
+        "xg": 160.771185
+      },
+      "power": {
+        "shots": 461,
+        "goals": 52,
+        "xg": 53.006597
+      },
+      "other": {
+        "shots": 284,
+        "goals": 44,
+        "xg": 46.062012
+      }
+    }
+  },
+  "losses": {
+    "finishing": -0.072033,
+    "five": 0.23478,
+    "power": 0.128194
+  },
+  "omitOne": [
+    null,
+    "finishing",
+    "five",
+    null,
+    null,
+    "five",
+    "five"
+  ],
+  "rulesTopic": null,
+  "moments": [
+    {
+      "id": "g5-452",
+      "game": 5,
+      "gameId": 2024030215,
+      "eventId": 452,
+      "period": 1,
+      "time": "19:16",
+      "shooter": "Matthew Knies",
+      "xg": 0.463,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2024030215/play-by-play"
+    },
+    {
+      "id": "g2-106",
+      "game": 2,
+      "gameId": 2024030212,
+      "eventId": 106,
+      "period": 1,
+      "time": "02:55",
+      "shooter": "Matthew Knies",
+      "xg": 0.408,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2024030212/play-by-play"
+    },
+    {
+      "id": "g1-401",
+      "game": 1,
+      "gameId": 2024030211,
+      "eventId": 401,
+      "period": 1,
+      "time": "14:44",
+      "shooter": "William Nylander",
+      "xg": 0.3259,
+      "state": "power",
+      "outcome": "Missed",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2024030211/play-by-play"
+    },
+    {
+      "id": "g7-415",
+      "game": 7,
+      "gameId": 2024030217,
+      "eventId": 415,
+      "period": 1,
+      "time": "13:23",
+      "shooter": "Max Pacioretty",
+      "xg": 0.3191,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2024030217/play-by-play"
+    },
+    {
+      "id": "g3-354",
+      "game": 3,
+      "gameId": 2024030213,
+      "eventId": 354,
+      "period": 2,
+      "time": "18:39",
+      "shooter": "Steven Lorentz",
+      "xg": 0.2614,
+      "state": "five",
+      "outcome": "Missed",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2024030213/play-by-play"
+    },
+    {
+      "id": "g1-481",
+      "game": 1,
+      "gameId": 2024030211,
+      "eventId": 481,
+      "period": 1,
+      "time": "19:56",
+      "shooter": "Auston Matthews",
+      "xg": 0.2304,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2024030211/play-by-play"
+    },
+    {
+      "id": "g6-228",
+      "game": 6,
+      "gameId": 2024030216,
+      "eventId": 228,
+      "period": 1,
+      "time": "07:41",
+      "shooter": "Pontus Holmberg",
+      "xg": 0.2166,
+      "state": "five",
+      "outcome": "Missed",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2024030216/play-by-play"
+    },
+    {
+      "id": "g4-988",
+      "game": 4,
+      "gameId": 2024030214,
+      "eventId": 988,
+      "period": 3,
+      "time": "03:32",
+      "shooter": "Matthew Knies",
+      "xg": 0.1751,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2024030214/play-by-play"
+    },
+    {
+      "id": "g2-894",
+      "game": 2,
+      "gameId": 2024030212,
+      "eventId": 894,
+      "period": 3,
+      "time": "00:56",
+      "shooter": "Auston Matthews",
+      "xg": 0.1727,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2024030212/play-by-play"
+    },
+    {
+      "id": "g5-1033",
+      "game": 5,
+      "gameId": 2024030215,
+      "eventId": 1033,
+      "period": 3,
+      "time": "00:27",
+      "shooter": "Matthew Knies",
+      "xg": 0.1647,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2024030215/play-by-play"
+    },
+    {
+      "id": "g4-107",
+      "game": 4,
+      "gameId": 2024030214,
+      "eventId": 107,
+      "period": 2,
+      "time": "06:48",
+      "shooter": "Matthew Knies",
+      "xg": 0.0629,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2024030214/play-by-play"
+    },
+    {
+      "id": "g3-226",
+      "game": 3,
+      "gameId": 2024030213,
+      "eventId": 226,
+      "period": 1,
+      "time": "08:56",
+      "shooter": "John Tavares",
+      "xg": 0.0306,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2024030213/play-by-play"
+    },
+    {
+      "id": "g6-832",
+      "game": 6,
+      "gameId": 2024030216,
+      "eventId": 832,
+      "period": 2,
+      "time": "16:37",
+      "shooter": "Max Pacioretty",
+      "xg": 0.0271,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2024030216/play-by-play"
+    }
+  ],
+  "provenance": {
+    "shots": "https://moneypuck.com/data.htm",
+    "zipSha256": "0b0a1de7eec3ac62130ebb6da85020ef11a70be6307fafcb6b7b8963d3eb32be"
+  }
+}

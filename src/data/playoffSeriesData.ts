@@ -377,7 +377,7 @@ export const PLAYOFF_SERIES_HISTORY: PlayoffSeries[] = [
     result: 'W',
     score: '4-2',
     gamesPlayed: 6,
-    leafsGoalsFor: 22,
+    leafsGoalsFor: 19,
     leafsGoalsAgainst: 16,
     eliminationGameScore: '4-2 (Game 6 Win)',
     eliminationDate: 'May 1, 2025',

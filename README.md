@@ -1,24 +1,33 @@
-# Toronto Maple Leafs Playoff Review
+# Toronto Maple Leafs Playoff Evidence
 
-**2024 Boston replay: review finishing and saves first.** Toronto scored once on 21 power plays, but the bigger signal across five-on-five and power plays was a **1.49-goal-per-game deterioration in scoring relative to the quality of its chances**. The same review topic led after leaving out each game in turn. That tells an analyst where to start looking, not who caused the loss.
+**Toronto lost in seven to both Boston in 2024 and Florida in 2025. The same outcome does not imply the same review.**
 
-[Read the replay and open the first three NHL moments](docs/playoff-replay.md) · [See the proposed AI comparison](docs/replay-review-trial.md)
+| Series | First review | What supports it |
+| --- | --- | --- |
+| [Boston 2024](https://www.nhl.com/news/2024-stanley-cup-playoffs-first-round-schedule) | **Finishing and saves** | Scoring relative to expected goals deteriorated by **1.49 goals per game** versus the regular season. It stayed the first topic in **7 of 7** leave-one-game-out checks. |
+| [Florida 2025](https://www.nhl.com/news/2025-stanley-cup-playoffs-second-round-schedule-television-results) | **No single topic** | Five-on-five chance creation led in the full series, down **0.23 expected goals per game**, but led in only **3 of 7** leave-one-game-out checks. |
 
-The dashboard groups historical series results and exploratory hockey analysis so a reader can pick a series and decide what to investigate next.
+[Read the finished replay and source-linked moments](docs/playoff-replay.md) · [Open the reviewer trial design](docs/replay-review-trial.md)
 
-| Series | Outcome | Toronto goals for / against | Source |
-| --- | --- | ---: | --- |
-| 2024 first round vs. Boston | Lost 3–4 | 12 / 18 | [NHL game scores](https://www.nhl.com/news/2024-stanley-cup-playoffs-first-round-schedule) |
-| 2025 second round vs. Florida | Lost 3–4 | 17 / 26 | [NHL game scores](https://www.nhl.com/news/2025-stanley-cup-playoffs-second-round-schedule-television-results) |
+## What the dashboard does
 
-## What is and isn't verified
+- **Evidence:** 70 official NHL games across 11 matchups through 2025, including the 2020 qualifying round. Expand a series to see its game results and NHL records. Filter to Toronto's two series wins.
+- **Replay:** Choose Boston or Florida, see what changed versus the same team's regular season, and omit one game at a time. A stable result gives a short, source-linked review queue. An unstable result explicitly abstains.
+- **Optional AI:** For stable full-series cases, gives a second opinion using the same frozen candidate events as the rules-only baseline. It may rank allowed event IDs or abstain; it cannot add claims or alter the numbers. The [trial design](docs/replay-review-trial.md) tests analyst accuracy and time separately. No analyst-time improvement has been measured.
+- **Archive:** The original stories, roster commentary and predictions remain available as exploratory material. They are separated from the verified scores and replay.
 
-- The table reconciles the two series to official NHL scores. Other dashboard metrics and tactical explanations are exploratory and are not all tied to reproducible source data.
-- The optional Gemini analyst calls Google Search when a server-side key is present. The overview is historical. If the analyst cannot retrieve sources, it says so rather than filling in a current roster. Search links still need human review. Verify any current roster or transaction at [NHL.com](https://www.nhl.com/mapleleafs/).
-- The project does not yet measure analyst accuracy or review time with and without AI.
+The replay uses [MoneyPuck.com](https://moneypuck.com/data.htm) shot estimates and official NHL records. It prioritizes review time, not coaching or roster decisions. Read the [methods and limits](docs/playoff-replay.md#data-and-method).
 
-## Local development
+## Run locally
 
-With Node.js 24, run `npm ci` then `npm run dev` and open `http://localhost:3000/#replay`. The historical dashboard does not require a key. If enabling Gemini, set `GEMINI_API_KEY` on the server only; never commit the key.
+Use Node.js 24. The evidence dashboard works without an API key.
 
-Run `npm run lint` and `npm run build` to check the project. To serve the production build locally, run `NODE_ENV=production npm start`.
+```sh
+npm ci
+npm run dev
+npm run lint
+npm run build
+node --test tests/*.test.mjs
+```
+
+Open `http://localhost:3000` or go directly to `/#replay/boston-2024` or `/#replay/florida-2025`. To serve the production build locally, run `NODE_ENV=production npm start`. The optional replay comparison requires server-side `GEMINI_API_KEY` and `REPLAY_GEMINI_MODEL`; leave them unset for the no-key workflow.
