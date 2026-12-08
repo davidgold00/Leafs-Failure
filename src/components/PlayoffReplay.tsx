@@ -109,6 +109,12 @@ export function PlayoffReplay() {
                 <p className="mt-1 text-sm text-slate-300">
                   {m.state === 'five' ? 'Five-on-five' : 'Power play'} · {m.outcome} · {fmt(m.xg)} xG
                 </p>
+                {m.id === 'g2-202' && (
+                  <p className="mt-2 text-sm text-slate-300">
+                    Watch the full sequence: Domi scored on his own rebound at 10:32.
+                    {' '}<a className="text-sky-300 underline" href="https://www.nhl.com/news/Toronto-maple-leafs-boston-bruins-game-2-recap-April-22">NHL game recap</a>
+                  </p>
+                )}
                 <p className="mt-2 space-x-3 text-sm">
                   <a className="text-sky-300 underline" href={`https://www.nhl.com/gamecenter/${m.gameId}`}>Game Center</a>
                   <a className="text-sky-300 underline" href={m.source}>NHL event {m.eventId}</a>

@@ -20,7 +20,7 @@ The clocks are elapsed time in the period. The links go to the official game eve
 | --- | --- | --- | --- |
 | 1 | Game 1, P2 01:05 | John Tavares, saved on the power play | [NHL event 751](https://api-web.nhle.com/v1/gamecenter/2023030121/play-by-play) |
 | 2 | Game 5, P3 00:35 | Morgan Rielly, saved on the power play | [NHL event 1005](https://api-web.nhle.com/v1/gamecenter/2023030125/play-by-play) |
-| 3 | Game 2, P1 10:31 | Max Domi, saved at five-on-five | [NHL event 202](https://api-web.nhle.com/v1/gamecenter/2023030122/play-by-play) |
+| 3 | Game 2, P1 10:31–10:32 | Max Domi’s first shot was saved at five-on-five. He scored on his own rebound one second later. | [NHL event 202](https://api-web.nhle.com/v1/gamecenter/2023030122/play-by-play) · [Game recap](https://www.nhl.com/news/Toronto-maple-leafs-boston-bruins-game-2-recap-April-22) |
 
 ### Data and method
 
@@ -37,7 +37,7 @@ python3 scripts/build-playoff-replay.py
 npm ci
 npm run dev
 # Open http://localhost:3000/#replay
-node --test tests/replay.test.mjs
+node --test tests/*.test.mjs
 ```
 
 If a network blocks Python downloads, place `shots_2023.zip` from the MoneyPuck download page and `2023030121-play-by-play.json` through `2023030127-play-by-play.json` from the seven official event links in a folder; pass it as `--input`. the data packet records the archive checksum so changes to the source can be identified.

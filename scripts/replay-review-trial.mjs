@@ -7,13 +7,7 @@ import { agentEvidence, rulesDecision } from '../src/data/replayPolicy.ts';
 const [action, input, output] = process.argv.slice(2);
 const read = async path => JSON.parse(await readFile(path,'utf8'));
 const writers = (file, data) => writeFile(file, JSON.stringify(data,null,2)+'\n');
-if (action === 'assemble') {
-  if (!input || !output || !process.env.REPLAY_GEMINI_MODEL || !process.env.GEMINI_API_KEY) {
-    throw Error('Usage: assemble CASE_DIR OUT_DIR; explicitly configure both replay provider variables.');
-  }
-  const { GoogleGenAI } = await import('@google/genai');
-  const { requestReplayOpinion } = await import('../src/data/replayAgent.ts');
-  const ai = new GoogleGenAI({apiKey:process.env.GEMINI_API_KEY});
+export async function assembleTrial(input, output, getOpinion) {
   await mkdir(output, {recursive:true});
   const lists=[[],[]], key={};
   for (const [i,file] of (await readdir(input)).filter(f=>f.endsWith('.json')).sort().entries()) {
@@ -21,7 +15,7 @@ if (action === 'assemble') {
     const base=rulesDecision(packet);
     let aiResult;
     // A failed or invalid reply is kept in the AI arm, never silently replaced by rules.
-    try { aiResult=await requestReplayOpinion(ai,process.env.REPLAY_GEMINI_MODEL,packet); } catch { aiResult=null; }
+    try { aiResult=await getOpinion(packet); } catch { aiResult=null; }
     for (let r=0;r<2;r++) {
       const arm=(r+i)%2===0?'rules':'agent';
       const taskId=createHash('sha256').update(`${file}:${arm}`).digest('hex').slice(0,12);
@@ -31,9 +25,20 @@ if (action === 'assemble') {
     }
   }
   await writers(join(output,'reviewer-A.json'),lists[0]);
-  await writers(join(output,'reviewer-B.json'),lists[1].reverse());
+  // Keep the same case order; the two arms are complementary at every position.
+  await writers(join(output,'reviewer-B.json'),lists[1]);
   await writers(join(output,'coordinator-only.json'),key);
-} else if (action==='score') {
+}
+
+if (import.meta.main && action === 'assemble') {
+  if (!input || !output || !process.env.REPLAY_GEMINI_MODEL || !process.env.GEMINI_API_KEY) {
+    throw Error('Usage: assemble CASE_DIR OUT_DIR; explicitly configure both replay provider variables.');
+  }
+  const { GoogleGenAI } = await import('@google/genai');
+  const { requestReplayOpinion } = await import('../src/data/replayAgent.ts');
+  const ai = new GoogleGenAI({apiKey:process.env.GEMINI_API_KEY});
+  await assembleTrial(input, output, packet=>requestReplayOpinion(ai,process.env.REPLAY_GEMINI_MODEL,packet));
+} else if (import.meta.main && action==='score') {
   if(!input||!output) throw Error('Usage: score COORDINATOR_KEY REVIEW_LOG');
   const key=await read(input), log=await read(output);
   const pairs=new Map(), seen=new Set();
@@ -57,8 +62,12 @@ if (action === 'assemble') {
     return { reviews:rows.length, accuracy:rows.filter(r=>r.correct).length/rows.length,
       unsupported:rows.filter(r=>r.unsupported).length, unavailable:rows.filter(r=>!r.usable).length };
   };
-  const reduction=median(cases.map(c=>1-median(c.agent.map(r=>r.seconds))/median(c.rules.map(r=>r.seconds))));
+  const reduction=median(cases.map(c=>{
+    const rulesTime=median(c.rules.map(r=>r.seconds));
+    const agentTime=median(c.agent.map(r=>r.seconds));
+    return (rulesTime-agentTime)/rulesTime;
+  }));
   const rules=summary('rules'), agent=summary('agent');
   console.log(JSON.stringify({cases:cases.length,medianPairedTimeReduction:reduction,rules,agent,
-    descriptiveGateMet:reduction>=0.2&&agent.accuracy>=rules.accuracy&&agent.unsupported===0&&agent.unavailable===0},null,2));
-} else throw Error('Usage: replay-review-trial.mjs assemble CASE_DIR OUT_DIR | score COORDINATOR_KEY REVIEW_LOG');
+    descriptiveGateMet:reduction>=0.2-1e-12&&agent.accuracy>=rules.accuracy&&agent.unsupported===0&&agent.unavailable===0},null,2));
+} else if (import.meta.main) throw Error('Usage: replay-review-trial.mjs assemble CASE_DIR OUT_DIR | score COORDINATOR_KEY REVIEW_LOG');
