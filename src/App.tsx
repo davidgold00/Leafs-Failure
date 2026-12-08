@@ -112,7 +112,7 @@ export default function App() {
               className="text-blue-400 hover:text-blue-300 font-medium transition-colors cursor-pointer flex items-center gap-1.5"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-              <span>Ask Real-Time AI Analyst</span>
+              <span>Ask the AI Analyst</span>
             </button>
           </div>
         </div>

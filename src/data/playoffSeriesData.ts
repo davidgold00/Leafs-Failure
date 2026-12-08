@@ -337,7 +337,7 @@ export const PLAYOFF_SERIES_HISTORY: PlayoffSeries[] = [
     score: '3-4',
     gamesPlayed: 7,
     leafsGoalsFor: 12,
-    leafsGoalsAgainst: 14,
+    leafsGoalsAgainst: 18, // Total from the seven NHL game scores; see README.
     eliminationGameScore: '1-2 (OT, Game 7)',
     eliminationDate: 'May 4, 2024',
     coreFourPoints: {
@@ -416,12 +416,12 @@ export const PLAYOFF_SERIES_HISTORY: PlayoffSeries[] = [
     opponentLogo: 'FLA',
     round: 'Eastern 2nd Round',
     result: 'L',
-    score: '2-4',
-    gamesPlayed: 6,
-    leafsGoalsFor: 14,
-    leafsGoalsAgainst: 19,
-    eliminationGameScore: '1-3 (Game 6)',
-    eliminationDate: 'May 16, 2025',
+    score: '3-4',
+    gamesPlayed: 7,
+    leafsGoalsFor: 17,
+    leafsGoalsAgainst: 26, // Total from the seven NHL game scores; see README.
+    eliminationGameScore: '1-6 (Game 7)',
+    eliminationDate: 'May 18, 2025',
     coreFourPoints: {
       matthews: { g: 2, a: 1, pts: 3, shots: 22 },
       marner: { g: 0, a: 3, pts: 3, shots: 11 },
@@ -441,8 +441,8 @@ export const PLAYOFF_SERIES_HISTORY: PlayoffSeries[] = [
       savePercent: 0.912,
       gsax: 1.1,
     },
-    autopsyFinding: 'Second-round ceiling reaffirmed against the reigning champions. Florida\'s suffocating 2-1-2 heavy forecheck once again starved Toronto of inner-slot access, limiting the Leafs to 2 or fewer goals in 4 of the 6 games.',
-    criticalMoment: 'Game 6 on home ice: trailing 2-1 in the 3rd period, Toronto went 0-for-2 on the power play without registering an inner-slot shot before an empty-netter sealed Florida\'s advancement.',
+    autopsyFinding: 'Toronto won the first two games but scored two or fewer goals in each of the final four. Florida outscored Toronto 26-17 across the series.',
+    criticalMoment: 'Toronto forced Game 7 with a 2-0 road win before losing 6-1 at home.',
     regularSeasonContext: {
       points: 104,
       standingsRank: '2nd in Atlantic',

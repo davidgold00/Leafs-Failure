@@ -59,7 +59,7 @@ export const OverviewHero: React.FC<OverviewHeroProps> = ({ onNavigate, onOpenAn
                 className="px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-white bg-slate-800/90 hover:bg-slate-700/90 border border-slate-700 rounded-md transition-colors whitespace-nowrap cursor-pointer flex items-center gap-2"
               >
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                <span>Real-Time AI Analyst (Live Grounded)</span>
+                <span>Ask the AI Analyst</span>
               </button>
             </div>
           </div>

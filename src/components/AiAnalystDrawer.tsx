@@ -28,17 +28,11 @@ export const AiAnalystDrawer: React.FC<AiAnalystDrawerProps> = ({ isOpen, onClos
   const [conversation, setConversation] = useState<MessageItem[]>([
     {
       id: 'initial-welcome',
-      q: 'Verify the current Toronto Maple Leafs status, playoff ceiling, and roster evolution.',
-      a: `### Real-Time Intelligence & Playoff Diagnostic\n\n**1. Real-Time Sourced Status:**\n- **Head Coach:** Jim Hiller (named head coach June 17, 2026, replacing Craig Berube).\n- **Key Transactions:** Mitch Marner is now with the Vegas Golden Knights on an 8-year, $96M contract ($12.0M AAV). On September 28, 2026, Matthew Knies was traded to Columbus for sniper Kirill Marchenko.\n- **Playoff History:** In the Auston Matthews era (2016–Present), the Maple Leafs hold **two series victories** (2023 vs Tampa Bay, 2025 vs Ottawa) alongside a **2–12 record in elimination games**.\n\n**2. Core Forensic Reasons for Failure:**\n- **Rush Offense Collapse:** Regular season rush xGF drops from 6.8/60 down to 2.7/60 in closeouts as opponents erect 1-2-2 neutral trap barriers.\n- **Net-Front Screening Deficit:** Opposing goalies boast a .938 SV% in elimination games against Toronto because only **11.2% of shots are screened** (compared to 26.1% for Florida).\n- **Special Teams Freeze:** Power play drops to 9.7% in elimination contests due to predictable perimeter passing.\n\n*This agent is actively connected to Google Search grounding to fetch live data on any game, roster move, or analytical query.*`,
-      sources: [
-        { title: 'NHL.com Official Maple Leafs Roster & Team Information', url: 'https://www.nhl.com/mapleleafs/roster' },
-        { title: 'Natural Stat Trick - Toronto Maple Leafs Playoff Data', url: 'https://www.naturalstattrick.com' },
-        { title: 'PuckPedia - Maple Leafs Salary Cap & Contracts', url: 'https://puckpedia.com' },
-      ],
-      searchQueries: ['Toronto Maple Leafs current roster head coach', 'Leafs playoff elimination record'],
-      grounded: true,
-      model: 'gemini-3.8-flash',
-      timestamp: 'Verified Live',
+      q: 'What can the analyst do?',
+      a: 'The optional analyst can answer questions when server-side search returns sources. The dashboard is historical and is not a live roster feed.',
+      grounded: false,
+      model: 'Start here',
+      timestamp: '',
     },
   ]);
 
@@ -70,10 +64,10 @@ export const AiAnalystDrawer: React.FC<AiAnalystDrawerProps> = ({ isOpen, onClos
     const userPrompt = promptText.trim();
     setQuery('');
     setLoading(true);
-    setLoadingStep('Searching live web via Google Search Grounding...');
+    setLoadingStep('Requesting analyst response...');
 
     const stepTimer = setTimeout(() => {
-      setLoadingStep('Analyzing NHL tracking models & advanced metrics (xG, screen rates, GSAx)...');
+      setLoadingStep('Waiting for analyst response...');
     }, 1200);
 
     try {
@@ -136,7 +130,7 @@ export const AiAnalystDrawer: React.FC<AiAnalystDrawerProps> = ({ isOpen, onClos
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
               </span>
               <span className="text-[11px] font-bold text-emerald-400 uppercase tracking-wider font-mono-numbers">
-                Live Google Search Grounding Active
+                Search Available When Configured
               </span>
               <span className="text-slate-600">·</span>
               <span className="text-[10px] font-mono-numbers px-2 py-0.5 rounded bg-blue-950 text-blue-300 border border-blue-800/60">
@@ -147,7 +141,7 @@ export const AiAnalystDrawer: React.FC<AiAnalystDrawerProps> = ({ isOpen, onClos
               Real-Time Leafs Intelligence & Playoff Agent
             </h3>
             <p className="text-xs text-slate-400 mt-0.5">
-              Powered by server-side Gemini 3.8 Flash with live Google Search retrieval and deep NHL tracking analytics.
+              Optional server-side Gemini with Google Search. Check the returned sources before using an answer.
             </p>
           </div>
 
@@ -227,7 +221,7 @@ export const AiAnalystDrawer: React.FC<AiAnalystDrawerProps> = ({ isOpen, onClos
                           Grounded with Google Search
                         </span>
                       ) : (
-                        <span className="text-slate-400">Forensic Model</span>
+                        <span className="text-slate-400">Not live-verified</span>
                       )}
                       <span className="text-slate-600">·</span>
                       <span className="text-slate-500">{msg.model}</span>
@@ -269,11 +263,11 @@ export const AiAnalystDrawer: React.FC<AiAnalystDrawerProps> = ({ isOpen, onClos
                     </div>
                   )}
 
-                  {/* Live Web Sources & Citations */}
+                  {/* Sources */}
                   {msg.sources && msg.sources.length > 0 && (
                     <div className="pt-2 border-t border-slate-800/80 space-y-2">
                       <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
-                        <span>📚 Live Web Sources & Citations ({msg.sources.length}):</span>
+                        <span>📚 Sources ({msg.sources.length}):</span>
                       </div>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                         {msg.sources.map((src, idx) => (
@@ -334,7 +328,7 @@ export const AiAnalystDrawer: React.FC<AiAnalystDrawerProps> = ({ isOpen, onClos
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Ask anything about current roster, Jim Hiller, Marner, Matthews xG, or live standings..."
+              placeholder="Ask about the 2024 Boston series or request current roster sources..."
               className="flex-1 bg-slate-900 border border-slate-800 focus:border-blue-500 rounded-xl px-4 py-3 text-xs sm:text-sm text-white placeholder-slate-500 focus:outline-none transition-colors shadow-inner"
               disabled={loading}
             />
@@ -349,7 +343,7 @@ export const AiAnalystDrawer: React.FC<AiAnalystDrawerProps> = ({ isOpen, onClos
           </form>
           <div className="mt-2 text-[10px] text-slate-500 flex items-center justify-between px-1">
             <span>Real-time agent queries run via server-side Gemini 3.8 Flash with Google Search Grounding.</span>
-            <span className="font-mono-numbers">Status: Real-Time Active</span>
+            <span className="font-mono-numbers">Live answers require search sources</span>
           </div>
         </div>
       </div>
