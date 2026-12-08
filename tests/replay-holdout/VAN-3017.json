@@ -1,0 +1,327 @@
+{
+  "team": "VAN",
+  "opponent": "NSH",
+  "season": "2023–24",
+  "games": [
+    {
+      "number": 1,
+      "id": 2023030171,
+      "date": "2024-04-21",
+      "opponent": "NSH",
+      "goals": 4,
+      "against": 2,
+      "offense": {
+        "five": {
+          "shots": 35,
+          "goals": 3,
+          "xg": 2.489695
+        },
+        "power": {
+          "shots": 5,
+          "goals": 0,
+          "xg": 0.257751
+        },
+        "other": {
+          "shots": 1,
+          "goals": 1,
+          "xg": 0.424888
+        }
+      }
+    },
+    {
+      "number": 2,
+      "id": 2023030172,
+      "date": "2024-04-23",
+      "opponent": "NSH",
+      "goals": 1,
+      "against": 4,
+      "offense": {
+        "five": {
+          "shots": 44,
+          "goals": 1,
+          "xg": 2.770266
+        },
+        "power": {
+          "shots": 6,
+          "goals": 0,
+          "xg": 0.382568
+        },
+        "other": {
+          "shots": 1,
+          "goals": 0,
+          "xg": 0.01
+        }
+      }
+    },
+    {
+      "number": 3,
+      "id": 2023030173,
+      "date": "2024-04-26",
+      "opponent": "NSH",
+      "goals": 2,
+      "against": 1,
+      "offense": {
+        "five": {
+          "shots": 16,
+          "goals": 0,
+          "xg": 0.750229
+        },
+        "power": {
+          "shots": 4,
+          "goals": 2,
+          "xg": 1.255107
+        },
+        "other": {
+          "shots": 1,
+          "goals": 0,
+          "xg": 0.019478
+        }
+      }
+    },
+    {
+      "number": 4,
+      "id": 2023030174,
+      "date": "2024-04-28",
+      "opponent": "NSH",
+      "goals": 4,
+      "against": 3,
+      "offense": {
+        "five": {
+          "shots": 24,
+          "goals": 2,
+          "xg": 1.245521
+        },
+        "power": {
+          "shots": 1,
+          "goals": 0,
+          "xg": 0.020544
+        },
+        "other": {
+          "shots": 9,
+          "goals": 2,
+          "xg": 1.630909
+        }
+      }
+    },
+    {
+      "number": 5,
+      "id": 2023030175,
+      "date": "2024-04-30",
+      "opponent": "NSH",
+      "goals": 1,
+      "against": 2,
+      "offense": {
+        "five": {
+          "shots": 32,
+          "goals": 1,
+          "xg": 1.827124
+        },
+        "power": {
+          "shots": 0,
+          "goals": 0,
+          "xg": 0
+        },
+        "other": {
+          "shots": 6,
+          "goals": 0,
+          "xg": 0.132935
+        }
+      }
+    },
+    {
+      "number": 6,
+      "id": 2023030176,
+      "date": "2024-05-03",
+      "opponent": "NSH",
+      "goals": 1,
+      "against": 0,
+      "offense": {
+        "five": {
+          "shots": 35,
+          "goals": 1,
+          "xg": 2.703647
+        },
+        "power": {
+          "shots": 0,
+          "goals": 0,
+          "xg": 0
+        },
+        "other": {
+          "shots": 1,
+          "goals": 0,
+          "xg": 0.019449
+        }
+      }
+    }
+  ],
+  "regular": {
+    "games": 82,
+    "offense": {
+      "five": {
+        "shots": 2661,
+        "goals": 187,
+        "xg": 167.141373
+      },
+      "power": {
+        "shots": 574,
+        "goals": 57,
+        "xg": 55.095393
+      },
+      "other": {
+        "shots": 236,
+        "goals": 35,
+        "xg": 36.731982
+      }
+    }
+  },
+  "losses": {
+    "finishing": 0.882481,
+    "five": 0.073896,
+    "power": 0.352567
+  },
+  "omitOne": [
+    "finishing",
+    "finishing",
+    "finishing",
+    "finishing",
+    "finishing",
+    "finishing"
+  ],
+  "rulesTopic": "finishing",
+  "moments": [
+    {
+      "id": "g2-1038",
+      "game": 2,
+      "gameId": 2023030172,
+      "eventId": 1038,
+      "period": 3,
+      "time": "09:36",
+      "shooter": "Dakota Joshua",
+      "xg": 0.4872,
+      "state": "five",
+      "outcome": "Missed",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030172/play-by-play"
+    },
+    {
+      "id": "g1-155",
+      "game": 1,
+      "gameId": 2023030171,
+      "eventId": 155,
+      "period": 1,
+      "time": "04:26",
+      "shooter": "Elias Pettersson",
+      "xg": 0.3567,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030171/play-by-play"
+    },
+    {
+      "id": "g6-552",
+      "game": 6,
+      "gameId": 2023030176,
+      "eventId": 552,
+      "period": 2,
+      "time": "17:20",
+      "shooter": "J.T. Miller",
+      "xg": 0.3248,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030176/play-by-play"
+    },
+    {
+      "id": "g4-674",
+      "game": 4,
+      "gameId": 2023030174,
+      "eventId": 674,
+      "period": 2,
+      "time": "09:54",
+      "shooter": "Nils Hoglander",
+      "xg": 0.2931,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030174/play-by-play"
+    },
+    {
+      "id": "g5-154",
+      "game": 5,
+      "gameId": 2023030175,
+      "eventId": 154,
+      "period": 1,
+      "time": "19:33",
+      "shooter": "Pius Suter",
+      "xg": 0.1835,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030175/play-by-play"
+    },
+    {
+      "id": "g3-656",
+      "game": 3,
+      "gameId": 2023030173,
+      "eventId": 656,
+      "period": 2,
+      "time": "10:35",
+      "shooter": "J.T. Miller",
+      "xg": 0.16,
+      "state": "five",
+      "outcome": "Missed",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030173/play-by-play"
+    },
+    {
+      "id": "g2-411",
+      "game": 2,
+      "gameId": 2023030172,
+      "eventId": 411,
+      "period": 2,
+      "time": "19:20",
+      "shooter": "Elias Pettersson",
+      "xg": 0.101,
+      "state": "power",
+      "outcome": "Missed",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030172/play-by-play"
+    },
+    {
+      "id": "g1-948",
+      "game": 1,
+      "gameId": 2023030171,
+      "eventId": 948,
+      "period": 3,
+      "time": "01:36",
+      "shooter": "Elias Pettersson",
+      "xg": 0.0739,
+      "state": "power",
+      "outcome": "Missed",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030171/play-by-play"
+    },
+    {
+      "id": "g4-713",
+      "game": 4,
+      "gameId": 2023030174,
+      "eventId": 713,
+      "period": 2,
+      "time": "13:10",
+      "shooter": "Brock Boeser",
+      "xg": 0.0205,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030174/play-by-play"
+    },
+    {
+      "id": "g3-424",
+      "game": 3,
+      "gameId": 2023030173,
+      "eventId": 424,
+      "period": 1,
+      "time": "15:11",
+      "shooter": "J.T. Miller",
+      "xg": 0.0102,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030173/play-by-play"
+    }
+  ],
+  "provenance": {
+    "shots": "https://moneypuck.com/data.htm",
+    "zipSha256": "f28710f668baaa65756edd49e832ef96c835c2335ee6b955c18649403d6e6367"
+  }
+}

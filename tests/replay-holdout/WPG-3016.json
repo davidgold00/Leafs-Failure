@@ -1,0 +1,301 @@
+{
+  "team": "WPG",
+  "opponent": "COL",
+  "season": "2023–24",
+  "games": [
+    {
+      "number": 1,
+      "id": 2023030161,
+      "date": "2024-04-21",
+      "opponent": "COL",
+      "goals": 7,
+      "against": 6,
+      "offense": {
+        "five": {
+          "shots": 29,
+          "goals": 6,
+          "xg": 1.554422
+        },
+        "power": {
+          "shots": 8,
+          "goals": 1,
+          "xg": 0.492522
+        },
+        "other": {
+          "shots": 1,
+          "goals": 0,
+          "xg": 0.11174
+        }
+      }
+    },
+    {
+      "number": 2,
+      "id": 2023030162,
+      "date": "2024-04-23",
+      "opponent": "COL",
+      "goals": 2,
+      "against": 5,
+      "offense": {
+        "five": {
+          "shots": 36,
+          "goals": 2,
+          "xg": 2.28749
+        },
+        "power": {
+          "shots": 4,
+          "goals": 0,
+          "xg": 0.329232
+        },
+        "other": {
+          "shots": 3,
+          "goals": 0,
+          "xg": 0.135863
+        }
+      }
+    },
+    {
+      "number": 3,
+      "id": 2023030163,
+      "date": "2024-04-26",
+      "opponent": "COL",
+      "goals": 2,
+      "against": 6,
+      "offense": {
+        "five": {
+          "shots": 38,
+          "goals": 1,
+          "xg": 3.156671
+        },
+        "power": {
+          "shots": 3,
+          "goals": 1,
+          "xg": 0.429926
+        },
+        "other": {
+          "shots": 1,
+          "goals": 0,
+          "xg": 0.061739
+        }
+      }
+    },
+    {
+      "number": 4,
+      "id": 2023030164,
+      "date": "2024-04-28",
+      "opponent": "COL",
+      "goals": 1,
+      "against": 5,
+      "offense": {
+        "five": {
+          "shots": 35,
+          "goals": 1,
+          "xg": 1.432931
+        },
+        "power": {
+          "shots": 6,
+          "goals": 0,
+          "xg": 0.097442
+        },
+        "other": {
+          "shots": 2,
+          "goals": 0,
+          "xg": 0.176636
+        }
+      }
+    },
+    {
+      "number": 5,
+      "id": 2023030165,
+      "date": "2024-04-30",
+      "opponent": "COL",
+      "goals": 3,
+      "against": 6,
+      "offense": {
+        "five": {
+          "shots": 40,
+          "goals": 2,
+          "xg": 2.316925
+        },
+        "power": {
+          "shots": 4,
+          "goals": 1,
+          "xg": 0.26274
+        },
+        "other": {
+          "shots": 6,
+          "goals": 0,
+          "xg": 0.307027
+        }
+      }
+    }
+  ],
+  "regular": {
+    "games": 82,
+    "offense": {
+      "five": {
+        "shots": 2921,
+        "goals": 177,
+        "xg": 170.618415
+      },
+      "power": {
+        "shots": 460,
+        "goals": 44,
+        "xg": 38.780742
+      },
+      "other": {
+        "shots": 210,
+        "goals": 37,
+        "xg": 37.712924
+      }
+    }
+  },
+  "losses": {
+    "finishing": -0.386466,
+    "five": -0.068975,
+    "power": 0.150563
+  },
+  "omitOne": [
+    "finishing",
+    "power",
+    null,
+    null,
+    null
+  ],
+  "rulesTopic": null,
+  "moments": [
+    {
+      "id": "g3-742",
+      "game": 3,
+      "gameId": 2023030163,
+      "eventId": 742,
+      "period": 2,
+      "time": "06:58",
+      "shooter": "Sean Monahan",
+      "xg": 0.4173,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030163/play-by-play"
+    },
+    {
+      "id": "g5-956",
+      "game": 5,
+      "gameId": 2023030165,
+      "eventId": 956,
+      "period": 3,
+      "time": "13:08",
+      "shooter": "Gabriel Vilardi",
+      "xg": 0.3058,
+      "state": "five",
+      "outcome": "Missed",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030165/play-by-play"
+    },
+    {
+      "id": "g2-827",
+      "game": 2,
+      "gameId": 2023030162,
+      "eventId": 827,
+      "period": 2,
+      "time": "13:21",
+      "shooter": "Gabriel Vilardi",
+      "xg": 0.2921,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030162/play-by-play"
+    },
+    {
+      "id": "g4-643",
+      "game": 4,
+      "gameId": 2023030164,
+      "eventId": 643,
+      "period": 1,
+      "time": "19:39",
+      "shooter": "Vladislav Namestnikov",
+      "xg": 0.2252,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030164/play-by-play"
+    },
+    {
+      "id": "g1-309",
+      "game": 1,
+      "gameId": 2023030161,
+      "eventId": 309,
+      "period": 2,
+      "time": "17:55",
+      "shooter": "Kyle Connor",
+      "xg": 0.1994,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030161/play-by-play"
+    },
+    {
+      "id": "g2-1110",
+      "game": 2,
+      "gameId": 2023030162,
+      "eventId": 1110,
+      "period": 3,
+      "time": "12:41",
+      "shooter": "Sean Monahan",
+      "xg": 0.1652,
+      "state": "power",
+      "outcome": "Missed",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030162/play-by-play"
+    },
+    {
+      "id": "g1-971",
+      "game": 1,
+      "gameId": 2023030161,
+      "eventId": 971,
+      "period": 3,
+      "time": "05:31",
+      "shooter": "Sean Monahan",
+      "xg": 0.1211,
+      "state": "power",
+      "outcome": "Missed",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030161/play-by-play"
+    },
+    {
+      "id": "g5-932",
+      "game": 5,
+      "gameId": 2023030165,
+      "eventId": 932,
+      "period": 2,
+      "time": "18:25",
+      "shooter": "Sean Monahan",
+      "xg": 0.1039,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030165/play-by-play"
+    },
+    {
+      "id": "g4-539",
+      "game": 4,
+      "gameId": 2023030164,
+      "eventId": 539,
+      "period": 1,
+      "time": "15:55",
+      "shooter": "Nino Niederreiter",
+      "xg": 0.059,
+      "state": "power",
+      "outcome": "Missed",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030164/play-by-play"
+    },
+    {
+      "id": "g3-1166",
+      "game": 3,
+      "gameId": 2023030163,
+      "eventId": 1166,
+      "period": 3,
+      "time": "15:36",
+      "shooter": "Kyle Connor",
+      "xg": 0.0121,
+      "state": "power",
+      "outcome": "Missed",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030163/play-by-play"
+    }
+  ],
+  "provenance": {
+    "shots": "https://moneypuck.com/data.htm",
+    "zipSha256": "f28710f668baaa65756edd49e832ef96c835c2335ee6b955c18649403d6e6367"
+  }
+}

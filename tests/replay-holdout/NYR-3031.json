@@ -1,0 +1,353 @@
+{
+  "team": "NYR",
+  "opponent": "FLA",
+  "season": "2023–24",
+  "games": [
+    {
+      "number": 1,
+      "id": 2023030311,
+      "date": "2024-05-22",
+      "opponent": "FLA",
+      "goals": 0,
+      "against": 3,
+      "offense": {
+        "five": {
+          "shots": 32,
+          "goals": 0,
+          "xg": 1.707471
+        },
+        "power": {
+          "shots": 6,
+          "goals": 0,
+          "xg": 0.528072
+        },
+        "other": {
+          "shots": 5,
+          "goals": 0,
+          "xg": 0.44896
+        }
+      }
+    },
+    {
+      "number": 2,
+      "id": 2023030312,
+      "date": "2024-05-24",
+      "opponent": "FLA",
+      "goals": 2,
+      "against": 1,
+      "offense": {
+        "five": {
+          "shots": 41,
+          "goals": 2,
+          "xg": 1.800905
+        },
+        "power": {
+          "shots": 10,
+          "goals": 0,
+          "xg": 1.213171
+        },
+        "other": {
+          "shots": 1,
+          "goals": 0,
+          "xg": 0.01371
+        }
+      }
+    },
+    {
+      "number": 3,
+      "id": 2023030313,
+      "date": "2024-05-26",
+      "opponent": "FLA",
+      "goals": 5,
+      "against": 4,
+      "offense": {
+        "five": {
+          "shots": 21,
+          "goals": 4,
+          "xg": 1.390595
+        },
+        "power": {
+          "shots": 4,
+          "goals": 0,
+          "xg": 0.045103
+        },
+        "other": {
+          "shots": 3,
+          "goals": 1,
+          "xg": 0.255269
+        }
+      }
+    },
+    {
+      "number": 4,
+      "id": 2023030314,
+      "date": "2024-05-28",
+      "opponent": "FLA",
+      "goals": 2,
+      "against": 3,
+      "offense": {
+        "five": {
+          "shots": 22,
+          "goals": 1,
+          "xg": 1.156543
+        },
+        "power": {
+          "shots": 13,
+          "goals": 1,
+          "xg": 0.621717
+        },
+        "other": {
+          "shots": 0,
+          "goals": 0,
+          "xg": 0
+        }
+      }
+    },
+    {
+      "number": 5,
+      "id": 2023030315,
+      "date": "2024-05-30",
+      "opponent": "FLA",
+      "goals": 2,
+      "against": 3,
+      "offense": {
+        "five": {
+          "shots": 38,
+          "goals": 0,
+          "xg": 1.419177
+        },
+        "power": {
+          "shots": 8,
+          "goals": 0,
+          "xg": 1.013918
+        },
+        "other": {
+          "shots": 4,
+          "goals": 2,
+          "xg": 0.55949
+        }
+      }
+    },
+    {
+      "number": 6,
+      "id": 2023030316,
+      "date": "2024-06-01",
+      "opponent": "FLA",
+      "goals": 1,
+      "against": 2,
+      "offense": {
+        "five": {
+          "shots": 44,
+          "goals": 0,
+          "xg": 1.651058
+        },
+        "power": {
+          "shots": 1,
+          "goals": 0,
+          "xg": 0.018192
+        },
+        "other": {
+          "shots": 4,
+          "goals": 1,
+          "xg": 0.208494
+        }
+      }
+    }
+  ],
+  "regular": {
+    "games": 82,
+    "offense": {
+      "five": {
+        "shots": 2863,
+        "goals": 166,
+        "xg": 162.406876
+      },
+      "power": {
+        "shots": 581,
+        "goals": 61,
+        "xg": 54.139925
+      },
+      "other": {
+        "shots": 339,
+        "goals": 51,
+        "xg": 50.830518
+      }
+    }
+  },
+  "losses": {
+    "finishing": 0.888465,
+    "five": 0.459613,
+    "power": 0.086881
+  },
+  "omitOne": [
+    null,
+    "finishing",
+    "finishing",
+    "finishing",
+    "finishing",
+    "finishing"
+  ],
+  "rulesTopic": "finishing",
+  "moments": [
+    {
+      "id": "g1-1126",
+      "game": 1,
+      "gameId": 2023030311,
+      "eventId": 1126,
+      "period": 3,
+      "time": "12:41",
+      "shooter": "Alex Wennberg",
+      "xg": 0.3687,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030311/play-by-play"
+    },
+    {
+      "id": "g2-926",
+      "game": 2,
+      "gameId": 2023030312,
+      "eventId": 926,
+      "period": 2,
+      "time": "14:09",
+      "shooter": "Chris Kreider",
+      "xg": 0.3352,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030312/play-by-play"
+    },
+    {
+      "id": "g5-649",
+      "game": 5,
+      "gameId": 2023030315,
+      "eventId": 649,
+      "period": 2,
+      "time": "05:27",
+      "shooter": "Artemi Panarin",
+      "xg": 0.3179,
+      "state": "power",
+      "outcome": "Missed",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030315/play-by-play"
+    },
+    {
+      "id": "g3-1112",
+      "game": 3,
+      "gameId": 2023030313,
+      "eventId": 1112,
+      "period": 3,
+      "time": "03:05",
+      "shooter": "Alex Wennberg",
+      "xg": 0.2918,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030313/play-by-play"
+    },
+    {
+      "id": "g6-279",
+      "game": 6,
+      "gameId": 2023030316,
+      "eventId": 279,
+      "period": 1,
+      "time": "06:51",
+      "shooter": "Kaapo Kakko",
+      "xg": 0.2683,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030316/play-by-play"
+    },
+    {
+      "id": "g1-917",
+      "game": 1,
+      "gameId": 2023030311,
+      "eventId": 917,
+      "period": 2,
+      "time": "18:37",
+      "shooter": "Chris Kreider",
+      "xg": 0.2598,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030311/play-by-play"
+    },
+    {
+      "id": "g4-120",
+      "game": 4,
+      "gameId": 2023030314,
+      "eventId": 120,
+      "period": 1,
+      "time": "02:08",
+      "shooter": "Vincent Trocheck",
+      "xg": 0.2185,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030314/play-by-play"
+    },
+    {
+      "id": "g5-1018",
+      "game": 5,
+      "gameId": 2023030315,
+      "eventId": 1018,
+      "period": 3,
+      "time": "10:52",
+      "shooter": "Chris Kreider",
+      "xg": 0.1649,
+      "state": "five",
+      "outcome": "Missed",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030315/play-by-play"
+    },
+    {
+      "id": "g2-831",
+      "game": 2,
+      "gameId": 2023030312,
+      "eventId": 831,
+      "period": 2,
+      "time": "06:38",
+      "shooter": "Ryan Lindgren",
+      "xg": 0.1264,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030312/play-by-play"
+    },
+    {
+      "id": "g4-402",
+      "game": 4,
+      "gameId": 2023030314,
+      "eventId": 402,
+      "period": 1,
+      "time": "08:41",
+      "shooter": "Alexis Lafreniere",
+      "xg": 0.0506,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030314/play-by-play"
+    },
+    {
+      "id": "g6-394",
+      "game": 6,
+      "gameId": 2023030316,
+      "eventId": 394,
+      "period": 1,
+      "time": "12:01",
+      "shooter": "Chris Kreider",
+      "xg": 0.0182,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030316/play-by-play"
+    },
+    {
+      "id": "g3-931",
+      "game": 3,
+      "gameId": 2023030313,
+      "eventId": 931,
+      "period": 2,
+      "time": "11:20",
+      "shooter": "Mika Zibanejad",
+      "xg": 0.0158,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030313/play-by-play"
+    }
+  ],
+  "provenance": {
+    "shots": "https://moneypuck.com/data.htm",
+    "zipSha256": "f28710f668baaa65756edd49e832ef96c835c2335ee6b955c18649403d6e6367"
+  }
+}

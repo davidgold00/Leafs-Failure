@@ -1,0 +1,340 @@
+{
+  "team": "DAL",
+  "opponent": "EDM",
+  "season": "2023–24",
+  "games": [
+    {
+      "number": 1,
+      "id": 2023030321,
+      "date": "2024-05-23",
+      "opponent": "EDM",
+      "goals": 2,
+      "against": 3,
+      "offense": {
+        "five": {
+          "shots": 38,
+          "goals": 2,
+          "xg": 2.719872
+        },
+        "power": {
+          "shots": 15,
+          "goals": 0,
+          "xg": 1.155567
+        },
+        "other": {
+          "shots": 0,
+          "goals": 0,
+          "xg": 0
+        }
+      }
+    },
+    {
+      "number": 2,
+      "id": 2023030322,
+      "date": "2024-05-25",
+      "opponent": "EDM",
+      "goals": 3,
+      "against": 1,
+      "offense": {
+        "five": {
+          "shots": 35,
+          "goals": 2,
+          "xg": 2.564238
+        },
+        "power": {
+          "shots": 2,
+          "goals": 0,
+          "xg": 0.126708
+        },
+        "other": {
+          "shots": 1,
+          "goals": 1,
+          "xg": 0.471957
+        }
+      }
+    },
+    {
+      "number": 3,
+      "id": 2023030323,
+      "date": "2024-05-27",
+      "opponent": "EDM",
+      "goals": 5,
+      "against": 3,
+      "offense": {
+        "five": {
+          "shots": 31,
+          "goals": 4,
+          "xg": 2.626526
+        },
+        "power": {
+          "shots": 0,
+          "goals": 0,
+          "xg": 0
+        },
+        "other": {
+          "shots": 1,
+          "goals": 1,
+          "xg": 0.292298
+        }
+      }
+    },
+    {
+      "number": 4,
+      "id": 2023030324,
+      "date": "2024-05-29",
+      "opponent": "EDM",
+      "goals": 2,
+      "against": 5,
+      "offense": {
+        "five": {
+          "shots": 27,
+          "goals": 2,
+          "xg": 1.6541
+        },
+        "power": {
+          "shots": 1,
+          "goals": 0,
+          "xg": 0.010433
+        },
+        "other": {
+          "shots": 3,
+          "goals": 0,
+          "xg": 0.286715
+        }
+      }
+    },
+    {
+      "number": 5,
+      "id": 2023030325,
+      "date": "2024-05-31",
+      "opponent": "EDM",
+      "goals": 1,
+      "against": 3,
+      "offense": {
+        "five": {
+          "shots": 28,
+          "goals": 1,
+          "xg": 1.52921
+        },
+        "power": {
+          "shots": 4,
+          "goals": 0,
+          "xg": 0.404124
+        },
+        "other": {
+          "shots": 1,
+          "goals": 0,
+          "xg": 0.055993
+        }
+      }
+    },
+    {
+      "number": 6,
+      "id": 2023030326,
+      "date": "2024-06-02",
+      "opponent": "EDM",
+      "goals": 1,
+      "against": 2,
+      "offense": {
+        "five": {
+          "shots": 43,
+          "goals": 1,
+          "xg": 2.841624
+        },
+        "power": {
+          "shots": 7,
+          "goals": 0,
+          "xg": 0.082204
+        },
+        "other": {
+          "shots": 3,
+          "goals": 0,
+          "xg": 0.271835
+        }
+      }
+    }
+  ],
+  "regular": {
+    "games": 82,
+    "offense": {
+      "five": {
+        "shots": 3023,
+        "goals": 192,
+        "xg": 181.04649
+      },
+      "power": {
+        "shots": 504,
+        "goals": 58,
+        "xg": 59.031229
+      },
+      "other": {
+        "shots": 265,
+        "goals": 42,
+        "xg": 42.83389
+      }
+    }
+  },
+  "losses": {
+    "finishing": 0.740104,
+    "five": -0.114711,
+    "power": 0.423387
+  },
+  "omitOne": [
+    "power",
+    "finishing",
+    "finishing",
+    "finishing",
+    "finishing",
+    null
+  ],
+  "rulesTopic": null,
+  "moments": [
+    {
+      "id": "g4-848",
+      "game": 4,
+      "gameId": 2023030324,
+      "eventId": 848,
+      "period": 2,
+      "time": "16:09",
+      "shooter": "Evgenii Dadonov",
+      "xg": 0.4211,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030324/play-by-play"
+    },
+    {
+      "id": "g6-268",
+      "game": 6,
+      "gameId": 2023030326,
+      "eventId": 268,
+      "period": 2,
+      "time": "06:16",
+      "shooter": "Tyler Seguin",
+      "xg": 0.4053,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030326/play-by-play"
+    },
+    {
+      "id": "g3-695",
+      "game": 3,
+      "gameId": 2023030323,
+      "eventId": 695,
+      "period": 2,
+      "time": "11:10",
+      "shooter": "Mason Marchment",
+      "xg": 0.3525,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030323/play-by-play"
+    },
+    {
+      "id": "g2-632",
+      "game": 2,
+      "gameId": 2023030322,
+      "eventId": 632,
+      "period": 2,
+      "time": "06:00",
+      "shooter": "Evgenii Dadonov",
+      "xg": 0.2829,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030322/play-by-play"
+    },
+    {
+      "id": "g1-628",
+      "game": 1,
+      "gameId": 2023030321,
+      "eventId": 628,
+      "period": 2,
+      "time": "08:25",
+      "shooter": "Mason Marchment",
+      "xg": 0.2826,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030321/play-by-play"
+    },
+    {
+      "id": "g1-118",
+      "game": 1,
+      "gameId": 2023030321,
+      "eventId": 118,
+      "period": 1,
+      "time": "02:01",
+      "shooter": "Jamie Benn",
+      "xg": 0.2425,
+      "state": "five",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030321/play-by-play"
+    },
+    {
+      "id": "g5-1043",
+      "game": 5,
+      "gameId": 2023030325,
+      "eventId": 1043,
+      "period": 3,
+      "time": "13:27",
+      "shooter": "Esa Lindell",
+      "xg": 0.2322,
+      "state": "five",
+      "outcome": "Missed",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030325/play-by-play"
+    },
+    {
+      "id": "g5-210",
+      "game": 5,
+      "gameId": 2023030325,
+      "eventId": 210,
+      "period": 2,
+      "time": "17:19",
+      "shooter": "Tyler Seguin",
+      "xg": 0.1962,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030325/play-by-play"
+    },
+    {
+      "id": "g2-662",
+      "game": 2,
+      "gameId": 2023030322,
+      "eventId": 662,
+      "period": 2,
+      "time": "08:44",
+      "shooter": "Thomas Harley",
+      "xg": 0.0929,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030322/play-by-play"
+    },
+    {
+      "id": "g6-545",
+      "game": 6,
+      "gameId": 2023030326,
+      "eventId": 545,
+      "period": 1,
+      "time": "18:22",
+      "shooter": "Jason Robertson",
+      "xg": 0.0335,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030326/play-by-play"
+    },
+    {
+      "id": "g4-817",
+      "game": 4,
+      "gameId": 2023030324,
+      "eventId": 817,
+      "period": 2,
+      "time": "13:52",
+      "shooter": "Jamie Benn",
+      "xg": 0.0104,
+      "state": "power",
+      "outcome": "Saved",
+      "source": "https://api-web.nhle.com/v1/gamecenter/2023030324/play-by-play"
+    }
+  ],
+  "provenance": {
+    "shots": "https://moneypuck.com/data.htm",
+    "zipSha256": "f28710f668baaa65756edd49e832ef96c835c2335ee6b955c18649403d6e6367"
+  }
+}

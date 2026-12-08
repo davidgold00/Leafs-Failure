@@ -1,6 +1,8 @@
 # Toronto Maple Leafs Playoff Review
 
-Toronto scored **once on 21 power plays (4.8%)** in its 2024 series against Boston, down from **24.0%** in the regular season. That gives an analyst a place to start reviewing the series. It does not show whether the problem was creating chances, finishing them, or both. [NHL series recap](https://www.nhl.com/news/why-2023-24-toronto-maple-leafs-are-eliminated-from-postseason)
+**2024 Boston replay: review finishing and saves first.** Toronto scored once on 21 power plays, but the bigger signal across five-on-five and power plays was a **1.49-goal-per-game deterioration in scoring relative to the quality of its chances**. The same review topic led after leaving out each game in turn. That tells an analyst where to start looking, not who caused the loss.
+
+[Read the replay and open the first three NHL moments](docs/playoff-replay.md) · [See the proposed AI comparison](docs/replay-review-trial.md)
 
 The dashboard groups historical series results and exploratory hockey analysis so a reader can pick a series and decide what to investigate next.
 
@@ -17,6 +19,6 @@ The dashboard groups historical series results and exploratory hockey analysis s
 
 ## Local development
 
-With Node.js 24, run `npm ci` then `npm run dev` and open `http://localhost:3000`. The historical dashboard does not require a key. If enabling Gemini, set `GEMINI_API_KEY` on the server only; never commit the key.
+With Node.js 24, run `npm ci` then `npm run dev` and open `http://localhost:3000/#replay`. The historical dashboard does not require a key. If enabling Gemini, set `GEMINI_API_KEY` on the server only; never commit the key.
 
 Run `npm run lint` and `npm run build` to check the project. To serve the production build locally, run `NODE_ENV=production npm start`.

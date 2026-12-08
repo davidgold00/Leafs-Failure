@@ -4,6 +4,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import dotenv from 'dotenv';
 import { GoogleGenAI } from '@google/genai';
+import { requestReplayOpinion } from './src/data/replayAgent.ts';
 
 dotenv.config();
 
@@ -131,6 +132,19 @@ Always provide clear, objective, data-dense analysis with journalistic authority
       model: 'No live answer',
       timestamp: new Date().toISOString(),
     });
+  });
+
+  // Optional second opinion on frozen historical evidence; never accept a free-form prompt.
+  app.post('/api/replay/second-opinion', async (_req: Request, res: Response) => {
+    const model = process.env.REPLAY_GEMINI_MODEL;
+    if (!ai || !model) return res.status(503).json({ error: 'Optional agent is not enabled.' });
+    try {
+      const decision = await requestReplayOpinion(ai, model);
+      if (!decision) return res.status(422).json({ error: 'No evidence-checked agent answer.' });
+      return res.json(decision);
+    } catch {
+      return res.status(502).json({ error: 'The agent did not return a usable answer.' });
+    }
   });
 
   // The overview is a historical dashboard, not a live feed.
